@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agata Polak – sound art</title>
+<style>
+:root{
+  --bg:#121214; --panel:#1a1a1d; --bar:#232327; --line:#35353b; --ink:#6b7dff; --ultra:#3342ff; --grey:#8e8e99; --hi:#c9ccd8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:dark;
+}
+:root{--cur:url("data:image/png;base64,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") 0 0, auto;--cur2:url("data:image/png;base64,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") 0 0, pointer}
+html{scroll-padding-top:env(safe-area-inset-top,0px);cursor:var(--cur)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:#0a0a0c;color:var(--ink);font:14px/1.5 Tahoma,"Segoe UI",Verdana,sans-serif;cursor:var(--cur)}
+a,button,input{cursor:var(--cur2)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--hi);outline-offset:-2px}
+.win{max-width:1100px;margin:1.25rem auto;border:1px solid var(--line);background:var(--bg)}
+.title{display:flex;justify-content:space-between;padding:.35rem .7rem;background:var(--bar);color:var(--grey);border-bottom:1px solid var(--line);font-size:13px}
+.menu{display:flex;flex-wrap:wrap;background:var(--panel);border-bottom:1px solid var(--line)}
+.menu a{padding:.4rem .9rem;color:var(--hi);text-decoration:none}
+.menu a:hover{background:var(--ultra);color:#fff}
+.tool{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.5rem .6rem;background:var(--panel);border-bottom:1px solid var(--line)}
+.tool button{width:40px;height:34px;border:1px solid var(--line);background:var(--bar);color:var(--hi);font-size:15px;padding:0}
+.tool button:hover,.tool button[aria-pressed="true"]{background:var(--ultra);color:#fff}
+.seek{flex:1;min-width:120px;height:14px;background:#0a0a0c;border:1px solid var(--line)}
+.seek i{display:block;height:100%;width:0;background:var(--ultra)}
+#time{min-width:7.5em;color:var(--hi);font-variant-numeric:tabular-nums}
+.vol{display:flex;align-items:center;gap:.4rem;color:var(--grey)}
+.vol input{width:90px;accent-color:var(--ultra)}
+.main{display:grid;grid-template-columns:1fr 1.25fr}
+.art{padding:1.5rem;background:var(--panel);border-right:1px solid var(--line)}
+h1{font:700 clamp(2.6rem,8vw,5.2rem)/.95 Tahoma,"Segoe UI",Verdana,sans-serif;margin:0 0 1rem;color:var(--ultra);letter-spacing:-.02em}
+.art p{margin:0;max-width:28ch;font-size:1.1rem;color:var(--hi)}
+#wave{display:block;width:100%;height:100%;min-height:230px;background:#0a0a0c}
+h2{margin:0;padding:.35rem .7rem;background:var(--bar);color:var(--grey);font:400 13px Tahoma,"Segoe UI",Verdana,sans-serif;border-block:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:400;color:var(--grey);padding:.3rem .7rem;background:var(--panel);border-bottom:1px solid var(--line)}
+td{padding:0 .7rem}
+tr:nth-child(even) td{background:rgba(255,255,255,.03)}
+tr:hover td{background:#1c2260}
+tr.playing td{background:var(--ultra);color:#fff}
+td button{display:block;width:100%;min-height:36px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left}
+td.n{color:inherit;white-space:nowrap}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1.5rem;margin:0;padding:1rem .7rem}
+dt{color:var(--grey)}
+dd{margin:0;max-width:60ch}
+.mail{color:var(--hi)}
+.mail:hover{background:var(--ultra);color:#fff}
+.status{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.35rem .7rem;background:var(--bar);border-top:1px solid var(--line);color:var(--grey);font-size:13px}
+#grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:7;opacity:0;image-rendering:pixelated}
+@media (max-width:700px){.main{grid-template-columns:1fr}.art{border-right:0;border-bottom:1px solid var(--line)}.hide{display:none}}
+@media (prefers-reduced-motion:reduce){#grain{display:none}}
+</style>
+</head>
+<body>
+<canvas id="grain" aria-hidden="true"></canvas>
+<div class="win">
+  <div class="title" aria-hidden="true"><span>Agata Polak – sound art [foobar2000]</span><span>_ &#9633; &times;</span></div>
+  <nav class="menu" aria-label="Menu"><a href="#prace">Prace</a><a href="#o-mnie">O mnie</a><a href="#kontakt">Kontakt</a></nav>
+  <div class="tool">
+    <button id="prev" aria-label="Poprzedni utwór">&#9198;</button><button id="stop" aria-label="Stop">&#9209;</button><button id="play" aria-label="Odtwórz lub zatrzymaj" aria-pressed="false">&#9205;</button><button id="next" aria-label="Następny utwór">&#9197;</button>
+    <div class="seek" aria-hidden="true"><i id="seekfill"></i></div>
+    <span id="time">0:00 / &infin;</span>
+    <label class="vol">Głośność <input type="range" id="vol" min="0" max="100" value="60"></label>
+  </div>
+
+  <div class="main">
+    <header class="art">
+      <h1>Agata<br>Polak</h1>
+      <p>Sound art, instalacje dźwiękowe i praca z ciszą.</p>
+    </header>
+    <canvas id="wave" aria-label="Oscyloskop dźwięku" role="img"></canvas>
+  </div>
+
+  <section id="prace">
+    <h2>Playlista: Wybrane prace</h2>
+    <table>
+      <thead><tr><th>Tytuł</th><th>Rok</th><th class="hide">Forma</th><th>Czas</th></tr></thead>
+      <tbody>
+        <tr data-f="110"><td><button>Rezonans nr 1</button></td><td class="n">2026</td><td class="hide">instalacja, 8 kanałów</td><td class="n">&infin;</td></tr>
+        <tr data-f="98"><td><button>Cisza pomieszczenia</button></td><td class="n">2025</td><td class="hide">nagrania terenowe</td><td class="n">24:00</td></tr>
+        <tr data-f="130.81"><td><button>Pole częstotliwości</button></td><td class="n">2025</td><td class="hide">performance na żywo</td><td class="n">na żywo</td></tr>
+        <tr data-f="87.31"><td><button>Echo</button></td><td class="n">2024</td><td class="hide">dźwięk przestrzenny</td><td class="n">12:00</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="o-mnie">
+    <h2>Właściwości: O mnie</h2>
+    <dl>
+      <dt>Artystka</dt><dd>Agata Polak</dd>
+      <dt>Gatunek</dt><dd>Sound art</dd>
+      <dt>Opis</dt><dd>Tu wpisz kilka zdań o sobie: skąd jesteś, jak pracujesz z dźwiękiem, co Cię inspiruje. Tytuły prac to na razie przykłady.</dd>
+    </dl>
+  </section>
+
+  <section id="kontakt">
+    <h2>Właściwości: Kontakt</h2>
+    <dl><dt>E-mail</dt><dd><a class="mail" href="mailto:twoj@email.pl">twoj@email.pl</a></dd></dl>
+  </section>
+
+  <div class="status"><span id="status">Gotowy. Wybierz utwór z playlisty.</span><span id="info">generatywny | stereo | © 2026 Agata Polak</span></div>
+</div>
+
+<script>
+(function(){
+  var ctx,an,mg,fd,cur=null,idx=0,t0=0,rows=[].slice.call(document.querySelectorAll('tr[data-f]')),
+      $=function(i){return document.getElementById(i)},vol=$('vol'),pl=$('play'),sk=$('seekfill');
+  function mark(on){rows.forEach(function(r){r.classList.remove('playing')});if(on)rows[idx].classList.add('playing');pl.setAttribute('aria-pressed',on?'true':'false');}
+  function quiet(){
+    if(!cur)return;var c=cur,t=ctx.currentTime;cur=null;
+    c.g.gain.cancelScheduledValues(t);c.g.gain.setValueAtTime(c.g.gain.value,t);c.g.gain.linearRampToValueAtTime(0,t+.5);
+    c.o.forEach(function(o){o.stop(t+.6)});
+  }
+  function start(i){
+    quiet();idx=i;var f=parseFloat(rows[i].dataset.f);
+    try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();}catch(e){return;}
+    if(ctx.state==='suspended')ctx.resume();
+    if(!mg){mg=ctx.createGain();mg.connect(ctx.destination);an=ctx.createAnalyser();an.fftSize=8192;an.smoothingTimeConstant=.8;fd=new Uint8Array(an.frequencyBinCount);an.connect(mg);}
+    mg.gain.value=vol.value/100;
+    var g=ctx.createGain(),lg=ctx.createGain(),lfo=ctx.createOscillator();
+    g.gain.setValueAtTime(0,ctx.currentTime);g.gain.linearRampToValueAtTime(.2,ctx.currentTime+2);
+    lg.gain.value=f*.008;lfo.frequency.value=.15;lfo.connect(lg);lfo.start();
+    var os=[1,1.5,2,3.01].map(function(m,k){
+      var o=ctx.createOscillator(),og=ctx.createGain();
+      o.type=k?'sine':'triangle';o.frequency.value=f*m;o.detune.value=(k-1.5)*6;og.gain.value=[.5,.3,.2,.08][k];
+      o.connect(og);og.connect(g);lg.connect(o.frequency);o.start();return o;
+    });
+    g.connect(an);cur={g:g,o:os.concat(lfo)};t0=ctx.currentTime;mark(true);
+  }
+  function stop(){quiet();mark(false);}
+  function go(d){start((idx+d+rows.length)%rows.length);}
+  rows.forEach(function(r,i){r.querySelector('button').addEventListener('click',function(){(cur&&idx===i)?stop():start(i);});});
+  pl.addEventListener('click',function(){cur?stop():start(idx);});
+  $('stop').addEventListener('click',stop);
+  $('prev').addEventListener('click',function(){go(-1);});
+  $('next').addEventListener('click',function(){go(1);});
+  vol.addEventListener('input',function(){if(mg)mg.gain.value=vol.value/100;});
+  function fmt(s){s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+
+  var cv=$('wave'),g=cv.getContext('2d'),W,H,D=window.devicePixelRatio||1,td,t=0,
+      rm=matchMedia('(prefers-reduced-motion: reduce)').matches,css=getComputedStyle(document.documentElement);
+  function size(){var r=cv.getBoundingClientRect();W=cv.width=Math.max(1,Math.round(r.width*D));H=cv.height=Math.max(1,Math.round(r.height*D));}
+  size();addEventListener('resize',size);
+  function draw(){
+    g.clearRect(0,0,W,H);
+    var hi=css.getPropertyValue('--hi'),ul=css.getPropertyValue('--ultra'),ln=css.getPropertyValue('--line'),n=2048,s0=0;
+    g.globalAlpha=1;g.strokeStyle=ln;g.lineWidth=D;g.beginPath();g.moveTo(0,H/2);g.lineTo(W,H/2);g.stroke();
+    if(cur){
+      if(!td||td.length!==an.fftSize)td=new Uint8Array(an.fftSize);
+      an.getByteTimeDomainData(td);
+      for(var k=1;k<td.length-n;k++){if(td[k-1]<128&&td[k]>=128){s0=k;break;}}
+    }
+    function path(){
+      g.beginPath();
+      for(var x=0;x<=W;x+=2){
+        var y=H/2;
+        if(cur)y-=Math.max(-.46,Math.min(.46,(td[s0+Math.floor(x/W*(n-1))]-128)/128*1.5))*H;
+        else y+=Math.sin(x/W*20+t)*H*.004;
+        x?g.lineTo(x,y):g.moveTo(x,y);
+      }
+    }
+    path();g.strokeStyle=ul;g.globalAlpha=.55;g.lineWidth=6*D;g.stroke();
+    path();g.strokeStyle=hi;g.globalAlpha=1;g.lineWidth=1.6*D;g.stroke();
+    if(!rm)t+=.03;
+    var el=cur?ctx.currentTime-t0:0;
+    $('time').textContent=fmt(el)+' / \u221e';sk.style.width=cur?((el%90)/90*100)+'%':'0';
+    $('status').textContent=cur?'Odtwarzanie: '+rows[idx].querySelector('button').textContent:'Gotowy. Wybierz utwór z playlisty.';
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c=document.getElementById('grain'),x=c.getContext('2d'),lvl=0,last=scrollY,run=false;
+  function size(){c.width=Math.ceil(innerWidth/3);c.height=Math.ceil(innerHeight/3);}
+  size();addEventListener('resize',size);
+  function frame(){
+    lvl*=.92;
+    if(lvl<.02){lvl=0;c.style.opacity=0;run=false;return;}
+    c.style.opacity=Math.min(lvl,1)*.32;
+    var im=x.createImageData(c.width,c.height),d=im.data;
+    for(var i=0;i<d.length;i+=4){var v=Math.random()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}
+    x.putImageData(im,0,0);requestAnimationFrame(frame);
+  }
+  addEventListener('scroll',function(){
+    var dy=Math.abs(scrollY-last);last=scrollY;lvl=Math.min(1,lvl+dy/120+.15);
+    if(!run){run=true;requestAnimationFrame(frame);}
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
